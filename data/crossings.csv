@@ -1,0 +1,960 @@
+hour,route,direction,stop,boardings
+7,Astoria,SB,East 90th St,2
+7,South Brooklyn,NB,Red Hook/Atlantic Basin,6
+7,South Brooklyn,NB,Wall St/Pier 11,0
+7,South Brooklyn,SB,Red Hook/Atlantic Basin,0
+7,South Brooklyn,SB,Wall St/Pier 11,0
+7,Soundview,SB,Ferry Point Park,2
+8,Astoria,NB,Astoria,6
+8,Astoria,NB,Brooklyn Navy Yard,7
+8,Astoria,NB,East 34th Street,19
+8,Astoria,NB,Long Island City,7
+8,Astoria,NB,Roosevelt Island,2
+8,Astoria,NB,Wall St/Pier 11,0
+8,Astoria,SB,Astoria,25
+8,Astoria,SB,Brooklyn Navy Yard,0
+8,Astoria,SB,East 34th Street,1
+8,Astoria,SB,Long Island City,11
+8,Astoria,SB,Roosevelt Island,6
+8,Astoria,SB,Wall St/Pier 11,0
+8,East River,NB,Dumbo/Fulton Ferry,8
+8,East River,NB,East 34th Street,5
+8,East River,NB,Greenpoint,3
+8,East River,NB,Hunters Point South,0
+8,East River,NB,North Williamsburg,15
+8,East River,NB,South Williamsburg,0
+8,East River,NB,Wall St/Pier 11,12
+8,East River,SB,Dumbo/Fulton Ferry,15
+8,East River,SB,East 34th Street,21
+8,East River,SB,Greenpoint,9
+8,East River,SB,Hunters Point South,6
+8,East River,SB,North Williamsburg,9
+8,East River,SB,South Williamsburg,8
+8,East River,SB,Wall St/Pier 11,0
+8,Rockaway,NB,Rockaway,15
+8,Rockaway,NB,Sunset Park/BAT,0
+8,Rockaway,NB,Wall St/Pier 11,0
+8,Rockaway,SB,Rockaway,0
+8,Rockaway,SB,Sunset Park/BAT,3
+8,Rockaway,SB,Wall St/Pier 11,35
+8,South Brooklyn,NB,Atlantic Ave/BBP Pier 6,8
+8,South Brooklyn,NB,Bay Ridge,2
+8,South Brooklyn,NB,Red Hook/Atlantic Basin,89
+8,South Brooklyn,NB,Sunset Park/BAT,1
+8,South Brooklyn,NB,Wall St/Pier 11,0
+8,South Brooklyn,SB,Atlantic Ave/BBP Pier 6,2
+8,South Brooklyn,SB,Corlears Hook,0
+8,South Brooklyn,SB,Dumbo/Fulton Ferry,6
+8,South Brooklyn,SB,Wall St/Pier 11,15
+8,St. George,NB,Battery Park City/Vesey St.,0
+8,St. George,NB,Midtown West/W 39th St-Pier 79,0
+8,St. George,NB,St. George,13
+8,St. George,SB,Battery Park City/Vesey St.,1
+8,St. George,SB,Midtown West/W 39th St-Pier 79,23
+8,St. George,SB,St. George,0
+8,Soundview,NB,East 34th Street,3
+8,Soundview,NB,East 90th St,2
+8,Soundview,NB,Ferry Point Park,0
+8,Soundview,NB,Soundview,0
+8,Soundview,NB,Stuyvesant Cove,5
+8,Soundview,NB,Wall St/Pier 11,1
+8,Soundview,SB,East 34th Street,3
+8,Soundview,SB,East 90th St,14
+8,Soundview,SB,Ferry Point Park,9
+8,Soundview,SB,Soundview,9
+8,Soundview,SB,Stuyvesant Cove,5
+8,Soundview,SB,Wall St/Pier 11,0
+9,Astoria,NB,Brooklyn Navy Yard,3
+9,Astoria,NB,East 34th Street,16
+9,Astoria,NB,East 90th St,0
+9,Astoria,NB,Long Island City,20
+9,Astoria,NB,Roosevelt Island,9
+9,Astoria,NB,Wall St/Pier 11,4
+9,Astoria,SB,Astoria,45
+9,Astoria,SB,Brooklyn Navy Yard,10
+9,Astoria,SB,East 34th Street,10
+9,Astoria,SB,East 90th St,16
+9,Astoria,SB,Long Island City,44
+9,Astoria,SB,Roosevelt Island,53
+9,East River,NB,Dumbo/Fulton Ferry,16
+9,East River,NB,East 34th Street,14
+9,East River,NB,Greenpoint,22
+9,East River,NB,North Williamsburg,23
+9,East River,NB,South Williamsburg,5
+9,East River,NB,Wall St/Pier 11,24
+9,East River,SB,Dumbo/Fulton Ferry,9
+9,East River,SB,East 34th Street,29
+9,East River,SB,Greenpoint,37
+9,East River,SB,Hunters Point South,50
+9,East River,SB,North Williamsburg,28
+9,East River,SB,South Williamsburg,10
+9,East River,SB,Wall St/Pier 11,0
+9,Rockaway,NB,Rockaway,13
+9,Rockaway,NB,Sunset Park/BAT,2
+9,Rockaway,SB,Sunset Park/BAT,23
+9,Rockaway,SB,Wall St/Pier 11,249
+9,South Brooklyn,NB,Bay Ridge,23
+9,South Brooklyn,NB,Corlears Hook,0
+9,South Brooklyn,NB,Dumbo/Fulton Ferry,0
+9,South Brooklyn,NB,Red Hook/Atlantic Basin,76
+9,South Brooklyn,NB,Sunset Park/BAT,12
+9,South Brooklyn,NB,Wall St/Pier 11,0
+9,South Brooklyn,SB,Atlantic Ave/BBP Pier 6,4
+9,South Brooklyn,SB,Bay Ridge,0
+9,South Brooklyn,SB,Corlears Hook,2
+9,South Brooklyn,SB,Dumbo/Fulton Ferry,9
+9,South Brooklyn,SB,Red Hook/Atlantic Basin,3
+9,South Brooklyn,SB,Sunset Park/BAT,0
+9,South Brooklyn,SB,Wall St/Pier 11,9
+9,St. George,NB,Battery Park City/Vesey St.,6
+9,St. George,NB,Midtown West/W 39th St-Pier 79,0
+9,St. George,NB,St. George,9
+9,St. George,SB,Battery Park City/Vesey St.,0
+9,St. George,SB,Midtown West/W 39th St-Pier 79,17
+9,St. George,SB,St. George,0
+9,Soundview,NB,East 34th Street,2
+9,Soundview,NB,East 90th St,5
+9,Soundview,NB,Soundview,0
+9,Soundview,NB,Stuyvesant Cove,0
+9,Soundview,NB,Wall St/Pier 11,16
+9,Soundview,SB,East 34th Street,6
+9,Soundview,SB,East 90th St,55
+9,Soundview,SB,Soundview,12
+9,Soundview,SB,Stuyvesant Cove,23
+9,Soundview,SB,Wall St/Pier 11,0
+10,Astoria,NB,Astoria,28
+10,Astoria,NB,Brooklyn Navy Yard,18
+10,Astoria,NB,East 34th Street,40
+10,Astoria,NB,East 90th St,0
+10,Astoria,NB,Long Island City,37
+10,Astoria,NB,Roosevelt Island,14
+10,Astoria,NB,Wall St/Pier 11,31
+10,Astoria,SB,Astoria,34
+10,Astoria,SB,Brooklyn Navy Yard,2
+10,Astoria,SB,East 34th Street,24
+10,Astoria,SB,East 90th St,79
+10,Astoria,SB,Long Island City,53
+10,Astoria,SB,Roosevelt Island,44
+10,Astoria,SB,Wall St/Pier 11,0
+10,East River,NB,Dumbo/Fulton Ferry,64
+10,East River,NB,East 34th Street,22
+10,East River,NB,Greenpoint,27
+10,East River,NB,Hunters Point South,0
+10,East River,NB,North Williamsburg,35
+10,East River,NB,South Williamsburg,14
+10,East River,NB,Wall St/Pier 11,100
+10,East River,SB,Dumbo/Fulton Ferry,14
+10,East River,SB,East 34th Street,93
+10,East River,SB,Greenpoint,30
+10,East River,SB,Hunters Point South,74
+10,East River,SB,North Williamsburg,40
+10,East River,SB,South Williamsburg,3
+10,East River,SB,Wall St/Pier 11,0
+10,Governors Island,NB,Gov. Island/Yankee Pier,0
+10,Governors Island,NB,Wall St/Pier 11,0
+10,Governors Island,SB,Gov. Island/Yankee Pier,0
+10,Governors Island,SB,Wall St/Pier 11,45
+10,Rockaway,NB,Rockaway,88
+10,Rockaway,NB,Wall St/Pier 11,0
+10,Rockaway,SB,Rockaway,0
+10,Rockaway,SB,Sunset Park/BAT,28
+10,Rockaway,SB,Wall St/Pier 11,204
+10,South Brooklyn,NB,Atlantic Ave/BBP Pier 6,26
+10,South Brooklyn,NB,Bay Ridge,63
+10,South Brooklyn,NB,Corlears Hook,0
+10,South Brooklyn,NB,Dumbo/Fulton Ferry,0
+10,South Brooklyn,NB,Red Hook/Atlantic Basin,35
+10,South Brooklyn,NB,Sunset Park/BAT,14
+10,South Brooklyn,NB,Wall St/Pier 11,8
+10,South Brooklyn,SB,Atlantic Ave/BBP Pier 6,2
+10,South Brooklyn,SB,Bay Ridge,0
+10,South Brooklyn,SB,Corlears Hook,41
+10,South Brooklyn,SB,Dumbo/Fulton Ferry,22
+10,South Brooklyn,SB,Red Hook/Atlantic Basin,6
+10,South Brooklyn,SB,Sunset Park/BAT,0
+10,South Brooklyn,SB,Wall St/Pier 11,67
+10,St. George,NB,Battery Park City/Vesey St.,19
+10,St. George,NB,Midtown West/W 39th St-Pier 79,0
+10,St. George,NB,St. George,41
+10,St. George,SB,Battery Park City/Vesey St.,0
+10,St. George,SB,Midtown West/W 39th St-Pier 79,27
+10,St. George,SB,St. George,0
+10,Soundview,NB,East 34th Street,14
+10,Soundview,NB,East 90th St,0
+10,Soundview,NB,Ferry Point Park,0
+10,Soundview,NB,Soundview,0
+10,Soundview,NB,Stuyvesant Cove,9
+10,Soundview,NB,Wall St/Pier 11,19
+10,Soundview,SB,East 34th Street,10
+10,Soundview,SB,East 90th St,71
+10,Soundview,SB,Ferry Point Park,60
+10,Soundview,SB,Soundview,50
+10,Soundview,SB,Stuyvesant Cove,33
+11,Astoria,NB,Astoria,43
+11,Astoria,NB,Brooklyn Navy Yard,22
+11,Astoria,NB,East 34th Street,21
+11,Astoria,NB,East 90th St,0
+11,Astoria,NB,Long Island City,22
+11,Astoria,NB,Roosevelt Island,1
+11,Astoria,NB,Wall St/Pier 11,21
+11,Astoria,SB,Astoria,85
+11,Astoria,SB,East 34th Street,24
+11,Astoria,SB,East 90th St,169
+11,Astoria,SB,Long Island City,50
+11,Astoria,SB,Roosevelt Island,89
+11,Astoria,SB,Wall St/Pier 11,0
+11,East River,NB,Dumbo/Fulton Ferry,99
+11,East River,NB,East 34th Street,25
+11,East River,NB,Greenpoint,57
+11,East River,NB,Hunters Point South,0
+11,East River,NB,North Williamsburg,71
+11,East River,NB,South Williamsburg,17
+11,East River,NB,Wall St/Pier 11,127
+11,East River,SB,Dumbo/Fulton Ferry,11
+11,East River,SB,East 34th Street,297
+11,East River,SB,Greenpoint,68
+11,East River,SB,Hunters Point South,195
+11,East River,SB,North Williamsburg,95
+11,East River,SB,South Williamsburg,23
+11,East River,SB,Wall St/Pier 11,0
+11,Governors Island,NB,Gov. Island/Yankee Pier,3
+11,Governors Island,NB,Wall St/Pier 11,0
+11,Governors Island,SB,Gov. Island/Yankee Pier,0
+11,Governors Island,SB,Wall St/Pier 11,121
+11,Rockaway,NB,Rockaway,61
+11,Rockaway,NB,Sunset Park/BAT,9
+11,Rockaway,NB,Wall St/Pier 11,0
+11,Rockaway,SB,Rockaway,0
+11,Rockaway,SB,Sunset Park/BAT,44
+11,Rockaway,SB,Wall St/Pier 11,426
+11,South Brooklyn,NB,Atlantic Ave/BBP Pier 6,70
+11,South Brooklyn,NB,Bay Ridge,89
+11,South Brooklyn,NB,Corlears Hook,0
+11,South Brooklyn,NB,Dumbo/Fulton Ferry,0
+11,South Brooklyn,NB,Red Hook/Atlantic Basin,34
+11,South Brooklyn,NB,Sunset Park/BAT,9
+11,South Brooklyn,NB,Wall St/Pier 11,50
+11,South Brooklyn,SB,Atlantic Ave/BBP Pier 6,10
+11,South Brooklyn,SB,Bay Ridge,0
+11,South Brooklyn,SB,Corlears Hook,24
+11,South Brooklyn,SB,Dumbo/Fulton Ferry,141
+11,South Brooklyn,SB,Red Hook/Atlantic Basin,0
+11,South Brooklyn,SB,Sunset Park/BAT,0
+11,South Brooklyn,SB,Wall St/Pier 11,162
+11,St. George,NB,Battery Park City/Vesey St.,32
+11,St. George,NB,Midtown West/W 39th St-Pier 79,0
+11,St. George,NB,St. George,64
+11,St. George,SB,Battery Park City/Vesey St.,12
+11,St. George,SB,Midtown West/W 39th St-Pier 79,37
+11,St. George,SB,St. George,0
+11,Soundview,NB,East 34th Street,14
+11,Soundview,NB,East 90th St,9
+11,Soundview,NB,Ferry Point Park,0
+11,Soundview,NB,Soundview,0
+11,Soundview,NB,Stuyvesant Cove,20
+11,Soundview,NB,Wall St/Pier 11,35
+11,Soundview,SB,East 34th Street,21
+11,Soundview,SB,East 90th St,217
+11,Soundview,SB,Ferry Point Park,19
+11,Soundview,SB,Soundview,25
+11,Soundview,SB,Stuyvesant Cove,33
+11,Soundview,SB,Wall St/Pier 11,0
+12,Astoria,NB,Astoria,31
+12,Astoria,NB,Brooklyn Navy Yard,18
+12,Astoria,NB,East 34th Street,66
+12,Astoria,NB,East 90th St,0
+12,Astoria,NB,Long Island City,113
+12,Astoria,NB,Roosevelt Island,60
+12,Astoria,NB,Wall St/Pier 11,32
+12,Astoria,SB,Astoria,168
+12,Astoria,SB,Brooklyn Navy Yard,17
+12,Astoria,SB,East 34th Street,12
+12,Astoria,SB,East 90th St,121
+12,Astoria,SB,Long Island City,27
+12,Astoria,SB,Roosevelt Island,128
+12,Astoria,SB,Wall St/Pier 11,0
+12,East River,NB,Dumbo/Fulton Ferry,156
+12,East River,NB,East 34th Street,38
+12,East River,NB,Greenpoint,52
+12,East River,NB,Hunters Point South,0
+12,East River,NB,North Williamsburg,108
+12,East River,NB,South Williamsburg,52
+12,East River,NB,Wall St/Pier 11,205
+12,East River,SB,Dumbo/Fulton Ferry,66
+12,East River,SB,East 34th Street,236
+12,East River,SB,Greenpoint,92
+12,East River,SB,Hunters Point South,173
+12,East River,SB,North Williamsburg,142
+12,East River,SB,South Williamsburg,74
+12,East River,SB,Wall St/Pier 11,0
+12,Governors Island,NB,Gov. Island/Yankee Pier,19
+12,Governors Island,NB,Wall St/Pier 11,0
+12,Governors Island,SB,Gov. Island/Yankee Pier,0
+12,Governors Island,SB,Wall St/Pier 11,171
+12,Rockaway,NB,Rockaway,133
+12,Rockaway,NB,Sunset Park/BAT,33
+12,Rockaway,NB,Wall St/Pier 11,0
+12,Rockaway,SB,Rockaway,0
+12,Rockaway,SB,Sunset Park/BAT,14
+12,Rockaway,SB,Wall St/Pier 11,371
+12,South Brooklyn,NB,Atlantic Ave/BBP Pier 6,48
+12,South Brooklyn,NB,Bay Ridge,76
+12,South Brooklyn,NB,Corlears Hook,0
+12,South Brooklyn,NB,Dumbo/Fulton Ferry,2
+12,South Brooklyn,NB,Red Hook/Atlantic Basin,9
+12,South Brooklyn,NB,Sunset Park/BAT,24
+12,South Brooklyn,NB,Wall St/Pier 11,43
+12,South Brooklyn,SB,Atlantic Ave/BBP Pier 6,13
+12,South Brooklyn,SB,Bay Ridge,0
+12,South Brooklyn,SB,Corlears Hook,46
+12,South Brooklyn,SB,Dumbo/Fulton Ferry,99
+12,South Brooklyn,SB,Red Hook/Atlantic Basin,5
+12,South Brooklyn,SB,Sunset Park/BAT,0
+12,South Brooklyn,SB,Wall St/Pier 11,169
+12,St. George,NB,Battery Park City/Vesey St.,24
+12,St. George,NB,Midtown West/W 39th St-Pier 79,0
+12,St. George,NB,St. George,109
+12,St. George,SB,Battery Park City/Vesey St.,63
+12,St. George,SB,Midtown West/W 39th St-Pier 79,58
+12,St. George,SB,St. George,0
+12,Soundview,NB,East 34th Street,24
+12,Soundview,NB,East 90th St,9
+12,Soundview,NB,Ferry Point Park,0
+12,Soundview,NB,Soundview,4
+12,Soundview,NB,Stuyvesant Cove,36
+12,Soundview,NB,Wall St/Pier 11,46
+12,Soundview,SB,East 34th Street,19
+12,Soundview,SB,East 90th St,99
+12,Soundview,SB,Ferry Point Park,96
+12,Soundview,SB,Soundview,29
+12,Soundview,SB,Stuyvesant Cove,41
+12,Soundview,SB,Wall St/Pier 11,0
+13,Astoria,NB,Astoria,56
+13,Astoria,NB,Brooklyn Navy Yard,43
+13,Astoria,NB,East 34th Street,49
+13,Astoria,NB,East 90th St,0
+13,Astoria,NB,Long Island City,47
+13,Astoria,NB,Roosevelt Island,28
+13,Astoria,NB,Wall St/Pier 11,149
+13,Astoria,SB,Astoria,95
+13,Astoria,SB,Brooklyn Navy Yard,23
+13,Astoria,SB,East 34th Street,34
+13,Astoria,SB,East 90th St,130
+13,Astoria,SB,Long Island City,91
+13,Astoria,SB,Roosevelt Island,93
+13,Astoria,SB,Wall St/Pier 11,0
+13,East River,NB,Dumbo/Fulton Ferry,199
+13,East River,NB,East 34th Street,39
+13,East River,NB,Greenpoint,50
+13,East River,NB,Hunters Point South,0
+13,East River,NB,North Williamsburg,105
+13,East River,NB,South Williamsburg,64
+13,East River,NB,Wall St/Pier 11,311
+13,East River,SB,Dumbo/Fulton Ferry,75
+13,East River,SB,East 34th Street,243
+13,East River,SB,Greenpoint,80
+13,East River,SB,Hunters Point South,220
+13,East River,SB,North Williamsburg,118
+13,East River,SB,South Williamsburg,81
+13,East River,SB,Wall St/Pier 11,0
+13,Governors Island,NB,Gov. Island/Yankee Pier,41
+13,Governors Island,NB,Wall St/Pier 11,0
+13,Governors Island,SB,Gov. Island/Yankee Pier,0
+13,Governors Island,SB,Wall St/Pier 11,171
+13,Rockaway,NB,Rockaway,191
+13,Rockaway,NB,Sunset Park/BAT,11
+13,Rockaway,NB,Wall St/Pier 11,0
+13,Rockaway,SB,Rockaway,0
+13,Rockaway,SB,Sunset Park/BAT,54
+13,Rockaway,SB,Wall St/Pier 11,162
+13,South Brooklyn,NB,Atlantic Ave/BBP Pier 6,44
+13,South Brooklyn,NB,Bay Ridge,156
+13,South Brooklyn,NB,Corlears Hook,0
+13,South Brooklyn,NB,Dumbo/Fulton Ferry,13
+13,South Brooklyn,NB,Red Hook/Atlantic Basin,24
+13,South Brooklyn,NB,Sunset Park/BAT,40
+13,South Brooklyn,NB,Wall St/Pier 11,40
+13,South Brooklyn,SB,Atlantic Ave/BBP Pier 6,29
+13,South Brooklyn,SB,Bay Ridge,0
+13,South Brooklyn,SB,Corlears Hook,24
+13,South Brooklyn,SB,Dumbo/Fulton Ferry,113
+13,South Brooklyn,SB,Red Hook/Atlantic Basin,12
+13,South Brooklyn,SB,Sunset Park/BAT,2
+13,South Brooklyn,SB,Wall St/Pier 11,125
+13,St. George,NB,Battery Park City/Vesey St.,20
+13,St. George,NB,Midtown West/W 39th St-Pier 79,0
+13,St. George,NB,St. George,53
+13,St. George,SB,Battery Park City/Vesey St.,34
+13,St. George,SB,Midtown West/W 39th St-Pier 79,44
+13,St. George,SB,St. George,0
+13,Soundview,NB,East 34th Street,31
+13,Soundview,NB,East 90th St,19
+13,Soundview,NB,Ferry Point Park,0
+13,Soundview,NB,Soundview,0
+13,Soundview,NB,Stuyvesant Cove,38
+13,Soundview,NB,Wall St/Pier 11,63
+13,Soundview,SB,East 34th Street,15
+13,Soundview,SB,East 90th St,123
+13,Soundview,SB,Ferry Point Park,27
+13,Soundview,SB,Soundview,102
+13,Soundview,SB,Stuyvesant Cove,46
+13,Soundview,SB,Wall St/Pier 11,0
+14,Astoria,NB,Astoria,15
+14,Astoria,NB,Brooklyn Navy Yard,22
+14,Astoria,NB,East 34th Street,45
+14,Astoria,NB,East 90th St,0
+14,Astoria,NB,Long Island City,63
+14,Astoria,NB,Roosevelt Island,36
+14,Astoria,NB,Wall St/Pier 11,136
+14,Astoria,SB,Astoria,176
+14,Astoria,SB,Brooklyn Navy Yard,15
+14,Astoria,SB,East 34th Street,19
+14,Astoria,SB,East 90th St,239
+14,Astoria,SB,Long Island City,45
+14,Astoria,SB,Roosevelt Island,87
+14,Astoria,SB,Wall St/Pier 11,0
+14,East River,NB,Dumbo/Fulton Ferry,378
+14,East River,NB,East 34th Street,51
+14,East River,NB,Greenpoint,77
+14,East River,NB,Hunters Point South,0
+14,East River,NB,North Williamsburg,146
+14,East River,NB,South Williamsburg,42
+14,East River,NB,Wall St/Pier 11,313
+14,East River,SB,Dumbo/Fulton Ferry,79
+14,East River,SB,East 34th Street,277
+14,East River,SB,Greenpoint,61
+14,East River,SB,Hunters Point South,196
+14,East River,SB,North Williamsburg,183
+14,East River,SB,South Williamsburg,44
+14,East River,SB,Wall St/Pier 11,0
+14,Governors Island,NB,Gov. Island/Yankee Pier,74
+14,Governors Island,NB,Wall St/Pier 11,0
+14,Governors Island,SB,Gov. Island/Yankee Pier,0
+14,Governors Island,SB,Wall St/Pier 11,182
+14,Rockaway,NB,Rockaway,118
+14,Rockaway,NB,Sunset Park/BAT,53
+14,Rockaway,NB,Wall St/Pier 11,0
+14,Rockaway,SB,Rockaway,0
+14,Rockaway,SB,Sunset Park/BAT,37
+14,Rockaway,SB,Wall St/Pier 11,211
+14,South Brooklyn,NB,Atlantic Ave/BBP Pier 6,46
+14,South Brooklyn,NB,Bay Ridge,93
+14,South Brooklyn,NB,Corlears Hook,0
+14,South Brooklyn,NB,Dumbo/Fulton Ferry,14
+14,South Brooklyn,NB,Red Hook/Atlantic Basin,59
+14,South Brooklyn,NB,Sunset Park/BAT,19
+14,South Brooklyn,NB,Wall St/Pier 11,26
+14,South Brooklyn,SB,Atlantic Ave/BBP Pier 6,28
+14,South Brooklyn,SB,Bay Ridge,0
+14,South Brooklyn,SB,Corlears Hook,24
+14,South Brooklyn,SB,Dumbo/Fulton Ferry,162
+14,South Brooklyn,SB,Red Hook/Atlantic Basin,14
+14,South Brooklyn,SB,Sunset Park/BAT,0
+14,South Brooklyn,SB,Wall St/Pier 11,110
+14,St. George,NB,Battery Park City/Vesey St.,35
+14,St. George,NB,Midtown West/W 39th St-Pier 79,0
+14,St. George,NB,St. George,76
+14,St. George,SB,Battery Park City/Vesey St.,33
+14,St. George,SB,Midtown West/W 39th St-Pier 79,57
+14,St. George,SB,St. George,0
+14,Soundview,NB,East 34th Street,22
+14,Soundview,NB,East 90th St,6
+14,Soundview,NB,Ferry Point Park,0
+14,Soundview,NB,Soundview,0
+14,Soundview,NB,Stuyvesant Cove,20
+14,Soundview,NB,Wall St/Pier 11,180
+14,Soundview,SB,East 34th Street,27
+14,Soundview,SB,East 90th St,94
+14,Soundview,SB,Ferry Point Park,55
+14,Soundview,SB,Soundview,76
+14,Soundview,SB,Stuyvesant Cove,22
+14,Soundview,SB,Wall St/Pier 11,0
+15,Astoria,NB,Astoria,20
+15,Astoria,NB,Brooklyn Navy Yard,16
+15,Astoria,NB,East 34th Street,81
+15,Astoria,NB,East 90th St,0
+15,Astoria,NB,Long Island City,98
+15,Astoria,NB,Roosevelt Island,46
+15,Astoria,NB,Wall St/Pier 11,233
+15,Astoria,SB,Astoria,84
+15,Astoria,SB,Brooklyn Navy Yard,9
+15,Astoria,SB,East 34th Street,16
+15,Astoria,SB,East 90th St,129
+15,Astoria,SB,Long Island City,86
+15,Astoria,SB,Roosevelt Island,187
+15,Astoria,SB,Wall St/Pier 11,0
+15,East River,NB,Dumbo/Fulton Ferry,282
+15,East River,NB,East 34th Street,43
+15,East River,NB,Greenpoint,43
+15,East River,NB,Hunters Point South,0
+15,East River,NB,North Williamsburg,173
+15,East River,NB,South Williamsburg,32
+15,East River,NB,Wall St/Pier 11,255
+15,East River,SB,Dumbo/Fulton Ferry,131
+15,East River,SB,East 34th Street,317
+15,East River,SB,Greenpoint,53
+15,East River,SB,Hunters Point South,192
+15,East River,SB,North Williamsburg,161
+15,East River,SB,South Williamsburg,77
+15,East River,SB,Wall St/Pier 11,0
+15,Governors Island,NB,Gov. Island/Yankee Pier,69
+15,Governors Island,NB,Wall St/Pier 11,0
+15,Governors Island,SB,Gov. Island/Yankee Pier,0
+15,Governors Island,SB,Wall St/Pier 11,99
+15,Rockaway,NB,Rockaway,286
+15,Rockaway,NB,Sunset Park/BAT,38
+15,Rockaway,NB,Wall St/Pier 11,0
+15,Rockaway,SB,Rockaway,0
+15,Rockaway,SB,Sunset Park/BAT,6
+15,Rockaway,SB,Wall St/Pier 11,192
+15,South Brooklyn,NB,Atlantic Ave/BBP Pier 6,51
+15,South Brooklyn,NB,Bay Ridge,132
+15,South Brooklyn,NB,Corlears Hook,0
+15,South Brooklyn,NB,Dumbo/Fulton Ferry,16
+15,South Brooklyn,NB,Red Hook/Atlantic Basin,62
+15,South Brooklyn,NB,Sunset Park/BAT,91
+15,South Brooklyn,NB,Wall St/Pier 11,33
+15,South Brooklyn,SB,Atlantic Ave/BBP Pier 6,20
+15,South Brooklyn,SB,Bay Ridge,0
+15,South Brooklyn,SB,Corlears Hook,48
+15,South Brooklyn,SB,Dumbo/Fulton Ferry,140
+15,South Brooklyn,SB,Red Hook/Atlantic Basin,16
+15,South Brooklyn,SB,Sunset Park/BAT,2
+15,South Brooklyn,SB,Wall St/Pier 11,157
+15,St. George,NB,Battery Park City/Vesey St.,48
+15,St. George,NB,Midtown West/W 39th St-Pier 79,0
+15,St. George,NB,St. George,80
+15,St. George,SB,Battery Park City/Vesey St.,38
+15,St. George,SB,Midtown West/W 39th St-Pier 79,96
+15,St. George,SB,St. George,0
+15,Soundview,NB,East 34th Street,38
+15,Soundview,NB,East 90th St,24
+15,Soundview,NB,Ferry Point Park,0
+15,Soundview,NB,Soundview,0
+15,Soundview,NB,Stuyvesant Cove,37
+15,Soundview,NB,Wall St/Pier 11,141
+15,Soundview,SB,East 34th Street,8
+15,Soundview,SB,East 90th St,94
+15,Soundview,SB,Ferry Point Park,128
+15,Soundview,SB,Soundview,134
+15,Soundview,SB,Stuyvesant Cove,14
+15,Soundview,SB,Wall St/Pier 11,0
+16,Astoria,NB,Astoria,61
+16,Astoria,NB,Brooklyn Navy Yard,52
+16,Astoria,NB,East 34th Street,64
+16,Astoria,NB,East 90th St,0
+16,Astoria,NB,Long Island City,51
+16,Astoria,NB,Roosevelt Island,21
+16,Astoria,NB,Wall St/Pier 11,188
+16,Astoria,SB,Astoria,80
+16,Astoria,SB,Brooklyn Navy Yard,18
+16,Astoria,SB,East 34th Street,41
+16,Astoria,SB,East 90th St,103
+16,Astoria,SB,Long Island City,45
+16,Astoria,SB,Roosevelt Island,61
+16,Astoria,SB,Wall St/Pier 11,0
+16,East River,NB,Dumbo/Fulton Ferry,262
+16,East River,NB,East 34th Street,47
+16,East River,NB,Greenpoint,70
+16,East River,NB,Hunters Point South,0
+16,East River,NB,North Williamsburg,154
+16,East River,NB,South Williamsburg,86
+16,East River,NB,Wall St/Pier 11,367
+16,East River,SB,Dumbo/Fulton Ferry,282
+16,East River,SB,East 34th Street,260
+16,East River,SB,Greenpoint,61
+16,East River,SB,Hunters Point South,277
+16,East River,SB,North Williamsburg,132
+16,East River,SB,South Williamsburg,47
+16,East River,SB,Wall St/Pier 11,0
+16,Governors Island,NB,Gov. Island/Yankee Pier,165
+16,Governors Island,NB,Wall St/Pier 11,0
+16,Governors Island,SB,Gov. Island/Yankee Pier,0
+16,Governors Island,SB,Wall St/Pier 11,58
+16,Rockaway,NB,Rockaway,510
+16,Rockaway,NB,Sunset Park/BAT,3
+16,Rockaway,NB,Wall St/Pier 11,0
+16,Rockaway,SB,Rockaway,0
+16,Rockaway,SB,Sunset Park/BAT,17
+16,Rockaway,SB,Wall St/Pier 11,71
+16,South Brooklyn,NB,Atlantic Ave/BBP Pier 6,52
+16,South Brooklyn,NB,Bay Ridge,91
+16,South Brooklyn,NB,Corlears Hook,0
+16,South Brooklyn,NB,Dumbo/Fulton Ferry,17
+16,South Brooklyn,NB,Red Hook/Atlantic Basin,34
+16,South Brooklyn,NB,Sunset Park/BAT,39
+16,South Brooklyn,NB,Wall St/Pier 11,27
+16,South Brooklyn,SB,Atlantic Ave/BBP Pier 6,49
+16,South Brooklyn,SB,Bay Ridge,0
+16,South Brooklyn,SB,Corlears Hook,34
+16,South Brooklyn,SB,Dumbo/Fulton Ferry,65
+16,South Brooklyn,SB,Red Hook/Atlantic Basin,13
+16,South Brooklyn,SB,Sunset Park/BAT,0
+16,South Brooklyn,SB,Wall St/Pier 11,164
+16,St. George,NB,Battery Park City/Vesey St.,25
+16,St. George,NB,Midtown West/W 39th St-Pier 79,0
+16,St. George,NB,St. George,105
+16,St. George,SB,Battery Park City/Vesey St.,36
+16,St. George,SB,Midtown West/W 39th St-Pier 79,104
+16,St. George,SB,St. George,0
+16,Soundview,NB,East 34th Street,26
+16,Soundview,NB,East 90th St,26
+16,Soundview,NB,Ferry Point Park,0
+16,Soundview,NB,Soundview,0
+16,Soundview,NB,Stuyvesant Cove,20
+16,Soundview,NB,Wall St/Pier 11,321
+16,Soundview,SB,East 34th Street,17
+16,Soundview,SB,East 90th St,112
+16,Soundview,SB,Ferry Point Park,48
+16,Soundview,SB,Soundview,67
+16,Soundview,SB,Stuyvesant Cove,11
+16,Soundview,SB,Wall St/Pier 11,0
+17,Astoria,NB,Astoria,14
+17,Astoria,NB,Brooklyn Navy Yard,15
+17,Astoria,NB,East 34th Street,76
+17,Astoria,NB,East 90th St,0
+17,Astoria,NB,Long Island City,60
+17,Astoria,NB,Roosevelt Island,4
+17,Astoria,NB,Wall St/Pier 11,157
+17,Astoria,SB,Astoria,150
+17,Astoria,SB,Brooklyn Navy Yard,9
+17,Astoria,SB,East 34th Street,0
+17,Astoria,SB,East 90th St,160
+17,Astoria,SB,Long Island City,50
+17,Astoria,SB,Roosevelt Island,143
+17,Astoria,SB,Wall St/Pier 11,0
+17,East River,NB,Dumbo/Fulton Ferry,324
+17,East River,NB,East 34th Street,26
+17,East River,NB,Greenpoint,70
+17,East River,NB,Hunters Point South,0
+17,East River,NB,North Williamsburg,196
+17,East River,NB,South Williamsburg,38
+17,East River,NB,Wall St/Pier 11,312
+17,East River,SB,Dumbo/Fulton Ferry,119
+17,East River,SB,East 34th Street,245
+17,East River,SB,Greenpoint,39
+17,East River,SB,Hunters Point South,96
+17,East River,SB,North Williamsburg,171
+17,East River,SB,South Williamsburg,41
+17,East River,SB,Wall St/Pier 11,0
+17,Governors Island,NB,Gov. Island/Yankee Pier,179
+17,Governors Island,NB,Wall St/Pier 11,0
+17,Rockaway,NB,Rockaway,271
+17,Rockaway,NB,Sunset Park/BAT,8
+17,Rockaway,NB,Wall St/Pier 11,0
+17,Rockaway,SB,Rockaway,0
+17,Rockaway,SB,Sunset Park/BAT,2
+17,Rockaway,SB,Wall St/Pier 11,125
+17,South Brooklyn,NB,Atlantic Ave/BBP Pier 6,93
+17,South Brooklyn,NB,Bay Ridge,76
+17,South Brooklyn,NB,Corlears Hook,0
+17,South Brooklyn,NB,Dumbo/Fulton Ferry,4
+17,South Brooklyn,NB,Red Hook/Atlantic Basin,101
+17,South Brooklyn,NB,Sunset Park/BAT,62
+17,South Brooklyn,NB,Wall St/Pier 11,23
+17,South Brooklyn,SB,Atlantic Ave/BBP Pier 6,57
+17,South Brooklyn,SB,Bay Ridge,0
+17,South Brooklyn,SB,Corlears Hook,46
+17,South Brooklyn,SB,Dumbo/Fulton Ferry,128
+17,South Brooklyn,SB,Red Hook/Atlantic Basin,20
+17,South Brooklyn,SB,Sunset Park/BAT,0
+17,South Brooklyn,SB,Wall St/Pier 11,111
+17,St. George,NB,Battery Park City/Vesey St.,30
+17,St. George,NB,Midtown West/W 39th St-Pier 79,0
+17,St. George,NB,St. George,125
+17,St. George,SB,Battery Park City/Vesey St.,16
+17,St. George,SB,Midtown West/W 39th St-Pier 79,45
+17,St. George,SB,St. George,0
+17,Soundview,NB,East 34th Street,6
+17,Soundview,NB,East 90th St,8
+17,Soundview,NB,Ferry Point Park,0
+17,Soundview,NB,Soundview,0
+17,Soundview,NB,Stuyvesant Cove,15
+17,Soundview,NB,Wall St/Pier 11,150
+17,Soundview,SB,East 34th Street,16
+17,Soundview,SB,East 90th St,59
+17,Soundview,SB,Ferry Point Park,109
+17,Soundview,SB,Soundview,48
+17,Soundview,SB,Stuyvesant Cove,7
+17,Soundview,SB,Wall St/Pier 11,0
+18,Astoria,NB,Astoria,44
+18,Astoria,NB,Brooklyn Navy Yard,22
+18,Astoria,NB,East 34th Street,29
+18,Astoria,NB,East 90th St,0
+18,Astoria,NB,Long Island City,90
+18,Astoria,NB,Roosevelt Island,31
+18,Astoria,NB,Wall St/Pier 11,338
+18,Astoria,SB,Astoria,43
+18,Astoria,SB,Brooklyn Navy Yard,0
+18,Astoria,SB,East 34th Street,21
+18,Astoria,SB,East 90th St,81
+18,Astoria,SB,Long Island City,129
+18,Astoria,SB,Roosevelt Island,69
+18,Astoria,SB,Wall St/Pier 11,0
+18,East River,NB,Dumbo/Fulton Ferry,201
+18,East River,NB,East 34th Street,62
+18,East River,NB,Greenpoint,51
+18,East River,NB,Hunters Point South,0
+18,East River,NB,North Williamsburg,160
+18,East River,NB,South Williamsburg,9
+18,East River,NB,Wall St/Pier 11,340
+18,East River,SB,Dumbo/Fulton Ferry,119
+18,East River,SB,East 34th Street,194
+18,East River,SB,Greenpoint,36
+18,East River,SB,Hunters Point South,167
+18,East River,SB,North Williamsburg,166
+18,East River,SB,South Williamsburg,47
+18,East River,SB,Wall St/Pier 11,0
+18,Rockaway,NB,Rockaway,393
+18,Rockaway,NB,Sunset Park/BAT,34
+18,Rockaway,NB,Wall St/Pier 11,0
+18,Rockaway,SB,Rockaway,0
+18,Rockaway,SB,Sunset Park/BAT,11
+18,Rockaway,SB,Wall St/Pier 11,127
+18,South Brooklyn,NB,Atlantic Ave/BBP Pier 6,73
+18,South Brooklyn,NB,Bay Ridge,102
+18,South Brooklyn,NB,Corlears Hook,0
+18,South Brooklyn,NB,Dumbo/Fulton Ferry,10
+18,South Brooklyn,NB,Red Hook/Atlantic Basin,96
+18,South Brooklyn,NB,Sunset Park/BAT,9
+18,South Brooklyn,NB,Wall St/Pier 11,18
+18,South Brooklyn,SB,Atlantic Ave/BBP Pier 6,44
+18,South Brooklyn,SB,Bay Ridge,0
+18,South Brooklyn,SB,Corlears Hook,68
+18,South Brooklyn,SB,Dumbo/Fulton Ferry,35
+18,South Brooklyn,SB,Red Hook/Atlantic Basin,2
+18,South Brooklyn,SB,Sunset Park/BAT,0
+18,South Brooklyn,SB,Wall St/Pier 11,139
+18,St. George,NB,Battery Park City/Vesey St.,39
+18,St. George,NB,Midtown West/W 39th St-Pier 79,0
+18,St. George,NB,St. George,53
+18,St. George,SB,Battery Park City/Vesey St.,57
+18,St. George,SB,Midtown West/W 39th St-Pier 79,25
+18,St. George,SB,St. George,0
+18,Soundview,NB,East 34th Street,71
+18,Soundview,NB,East 90th St,20
+18,Soundview,NB,Ferry Point Park,0
+18,Soundview,NB,Soundview,0
+18,Soundview,NB,Stuyvesant Cove,9
+18,Soundview,NB,Wall St/Pier 11,200
+18,Soundview,SB,East 34th Street,1
+18,Soundview,SB,East 90th St,20
+18,Soundview,SB,Ferry Point Park,16
+18,Soundview,SB,Soundview,43
+18,Soundview,SB,Stuyvesant Cove,32
+18,Soundview,SB,Wall St/Pier 11,0
+19,Astoria,NB,Astoria,12
+19,Astoria,NB,Brooklyn Navy Yard,69
+19,Astoria,NB,East 34th Street,34
+19,Astoria,NB,East 90th St,0
+19,Astoria,NB,Long Island City,24
+19,Astoria,NB,Roosevelt Island,4
+19,Astoria,NB,Wall St/Pier 11,120
+19,Astoria,SB,Astoria,51
+19,Astoria,SB,Brooklyn Navy Yard,14
+19,Astoria,SB,East 34th Street,4
+19,Astoria,SB,East 90th St,120
+19,Astoria,SB,Long Island City,42
+19,Astoria,SB,Roosevelt Island,43
+19,Astoria,SB,Wall St/Pier 11,0
+19,East River,NB,Dumbo/Fulton Ferry,289
+19,East River,NB,East 34th Street,50
+19,East River,NB,Greenpoint,56
+19,East River,NB,Hunters Point South,0
+19,East River,NB,North Williamsburg,135
+19,East River,NB,South Williamsburg,26
+19,East River,NB,Wall St/Pier 11,315
+19,East River,SB,Dumbo/Fulton Ferry,58
+19,East River,SB,East 34th Street,130
+19,East River,SB,Greenpoint,18
+19,East River,SB,Hunters Point South,175
+19,East River,SB,North Williamsburg,55
+19,East River,SB,South Williamsburg,45
+19,East River,SB,Wall St/Pier 11,0
+19,Rockaway,NB,Rockaway,232
+19,Rockaway,NB,Sunset Park/BAT,0
+19,Rockaway,NB,Wall St/Pier 11,0
+19,Rockaway,SB,Rockaway,0
+19,Rockaway,SB,Sunset Park/BAT,4
+19,Rockaway,SB,Wall St/Pier 11,36
+19,South Brooklyn,NB,Atlantic Ave/BBP Pier 6,30
+19,South Brooklyn,NB,Bay Ridge,69
+19,South Brooklyn,NB,Corlears Hook,0
+19,South Brooklyn,NB,Dumbo/Fulton Ferry,7
+19,South Brooklyn,NB,Red Hook/Atlantic Basin,69
+19,South Brooklyn,NB,Sunset Park/BAT,2
+19,South Brooklyn,NB,Wall St/Pier 11,14
+19,South Brooklyn,SB,Atlantic Ave/BBP Pier 6,37
+19,South Brooklyn,SB,Bay Ridge,0
+19,South Brooklyn,SB,Corlears Hook,15
+19,South Brooklyn,SB,Dumbo/Fulton Ferry,144
+19,South Brooklyn,SB,Red Hook/Atlantic Basin,3
+19,South Brooklyn,SB,Sunset Park/BAT,1
+19,South Brooklyn,SB,Wall St/Pier 11,112
+19,St. George,NB,Battery Park City/Vesey St.,12
+19,St. George,NB,Midtown West/W 39th St-Pier 79,0
+19,St. George,NB,St. George,96
+19,St. George,SB,Battery Park City/Vesey St.,32
+19,St. George,SB,Midtown West/W 39th St-Pier 79,73
+19,St. George,SB,St. George,0
+19,Soundview,NB,East 34th Street,8
+19,Soundview,NB,East 90th St,7
+19,Soundview,NB,Ferry Point Park,0
+19,Soundview,NB,Soundview,0
+19,Soundview,NB,Stuyvesant Cove,8
+19,Soundview,NB,Wall St/Pier 11,109
+19,Soundview,SB,East 34th Street,13
+19,Soundview,SB,East 90th St,25
+19,Soundview,SB,Ferry Point Park,47
+19,Soundview,SB,Soundview,29
+19,Soundview,SB,Stuyvesant Cove,6
+19,Soundview,SB,Wall St/Pier 11,0
+20,Astoria,NB,Astoria,6
+20,Astoria,NB,Brooklyn Navy Yard,8
+20,Astoria,NB,East 34th Street,56
+20,Astoria,NB,East 90th St,0
+20,Astoria,NB,Long Island City,42
+20,Astoria,NB,Roosevelt Island,4
+20,Astoria,NB,Wall St/Pier 11,100
+20,Astoria,SB,Astoria,20
+20,Astoria,SB,Brooklyn Navy Yard,0
+20,Astoria,SB,East 34th Street,2
+20,Astoria,SB,East 90th St,24
+20,Astoria,SB,Long Island City,47
+20,Astoria,SB,Roosevelt Island,74
+20,Astoria,SB,Wall St/Pier 11,0
+20,East River,NB,Dumbo/Fulton Ferry,123
+20,East River,NB,East 34th Street,42
+20,East River,NB,Greenpoint,56
+20,East River,NB,Hunters Point South,0
+20,East River,NB,North Williamsburg,92
+20,East River,NB,South Williamsburg,6
+20,East River,NB,Wall St/Pier 11,53
+20,East River,SB,Dumbo/Fulton Ferry,90
+20,East River,SB,East 34th Street,97
+20,East River,SB,Greenpoint,20
+20,East River,SB,Hunters Point South,126
+20,East River,SB,North Williamsburg,72
+20,East River,SB,South Williamsburg,18
+20,East River,SB,Wall St/Pier 11,0
+20,Rockaway,NB,Rockaway,70
+20,Rockaway,NB,Sunset Park/BAT,12
+20,Rockaway,NB,Wall St/Pier 11,0
+20,Rockaway,SB,Rockaway,0
+20,Rockaway,SB,Sunset Park/BAT,3
+20,Rockaway,SB,Wall St/Pier 11,115
+20,South Brooklyn,NB,Atlantic Ave/BBP Pier 6,22
+20,South Brooklyn,NB,Bay Ridge,22
+20,South Brooklyn,NB,Corlears Hook,0
+20,South Brooklyn,NB,Dumbo/Fulton Ferry,12
+20,South Brooklyn,NB,Red Hook/Atlantic Basin,43
+20,South Brooklyn,NB,Sunset Park/BAT,14
+20,South Brooklyn,NB,Wall St/Pier 11,2
+20,South Brooklyn,SB,Atlantic Ave/BBP Pier 6,20
+20,South Brooklyn,SB,Bay Ridge,0
+20,South Brooklyn,SB,Corlears Hook,41
+20,South Brooklyn,SB,Dumbo/Fulton Ferry,49
+20,South Brooklyn,SB,Red Hook/Atlantic Basin,4
+20,South Brooklyn,SB,Sunset Park/BAT,0
+20,South Brooklyn,SB,Wall St/Pier 11,34
+20,St. George,NB,Battery Park City/Vesey St.,30
+20,St. George,NB,Midtown West/W 39th St-Pier 79,0
+20,St. George,NB,St. George,51
+20,St. George,SB,Battery Park City/Vesey St.,2
+20,St. George,SB,Midtown West/W 39th St-Pier 79,36
+20,St. George,SB,St. George,0
+20,Soundview,NB,East 34th Street,18
+20,Soundview,NB,East 90th St,10
+20,Soundview,NB,Ferry Point Park,0
+20,Soundview,NB,Stuyvesant Cove,1
+20,Soundview,NB,Wall St/Pier 11,150
+20,Soundview,SB,East 34th Street,3
+20,Soundview,SB,East 90th St,2
+20,Soundview,SB,Ferry Point Park,16
+20,Soundview,SB,Soundview,8
+20,Soundview,SB,Stuyvesant Cove,2
+20,Soundview,SB,Wall St/Pier 11,0
+21,Astoria,NB,Astoria,4
+21,Astoria,NB,Brooklyn Navy Yard,13
+21,Astoria,NB,East 34th Street,9
+21,Astoria,NB,East 90th St,0
+21,Astoria,NB,Long Island City,9
+21,Astoria,NB,Wall St/Pier 11,69
+21,Astoria,SB,Astoria,2
+21,Astoria,SB,Brooklyn Navy Yard,9
+21,Astoria,SB,East 34th Street,10
+21,Astoria,SB,East 90th St,32
+21,Astoria,SB,Long Island City,9
+21,Astoria,SB,Roosevelt Island,16
+21,Astoria,SB,Wall St/Pier 11,0
+21,East River,NB,Dumbo/Fulton Ferry,149
+21,East River,NB,East 34th Street,14
+21,East River,NB,Greenpoint,9
+21,East River,NB,Hunters Point South,0
+21,East River,NB,North Williamsburg,34
+21,East River,NB,South Williamsburg,13
+21,East River,NB,Wall St/Pier 11,124
+21,East River,SB,Dumbo/Fulton Ferry,91
+21,East River,SB,East 34th Street,42
+21,East River,SB,Greenpoint,2
+21,East River,SB,Hunters Point South,33
+21,East River,SB,North Williamsburg,27
+21,East River,SB,South Williamsburg,17
+21,East River,SB,Wall St/Pier 11,0
+21,Rockaway,NB,Rockaway,46
+21,Rockaway,NB,Sunset Park/BAT,7
+21,Rockaway,NB,Wall St/Pier 11,0
+21,Rockaway,SB,Rockaway,0
+21,South Brooklyn,NB,Atlantic Ave/BBP Pier 6,1
+21,South Brooklyn,NB,Bay Ridge,0
+21,South Brooklyn,NB,Corlears Hook,0
+21,South Brooklyn,NB,Dumbo/Fulton Ferry,2
+21,South Brooklyn,NB,Red Hook/Atlantic Basin,5
+21,South Brooklyn,NB,Sunset Park/BAT,9
+21,South Brooklyn,NB,Wall St/Pier 11,2
+21,South Brooklyn,SB,Atlantic Ave/BBP Pier 6,0
+21,South Brooklyn,SB,Bay Ridge,0
+21,South Brooklyn,SB,Dumbo/Fulton Ferry,43
+21,South Brooklyn,SB,Red Hook/Atlantic Basin,0
+21,South Brooklyn,SB,Sunset Park/BAT,0
+21,South Brooklyn,SB,Wall St/Pier 11,63
+21,St. George,NB,Battery Park City/Vesey St.,4
+21,St. George,NB,Midtown West/W 39th St-Pier 79,0
+21,St. George,NB,St. George,36
+21,St. George,SB,Battery Park City/Vesey St.,6
+21,St. George,SB,Midtown West/W 39th St-Pier 79,18
+21,St. George,SB,St. George,0
+21,Soundview,NB,East 34th Street,11
+21,Soundview,NB,East 90th St,2
+21,Soundview,NB,Ferry Point Park,0
+21,Soundview,NB,Soundview,0
+21,Soundview,NB,Stuyvesant Cove,6
+21,Soundview,NB,Wall St/Pier 11,143
+21,Soundview,SB,East 34th Street,4
+21,Soundview,SB,East 90th St,0
+21,Soundview,SB,Ferry Point Park,16
+21,Soundview,SB,Soundview,12
+21,Soundview,SB,Stuyvesant Cove,2
+21,Soundview,SB,Wall St/Pier 11,0
+22,Astoria,NB,Astoria,4
+22,Astoria,NB,East 90th St,0
+22,Astoria,NB,Roosevelt Island,2
+22,Astoria,SB,Brooklyn Navy Yard,1
+22,Astoria,SB,Wall St/Pier 11,0
+22,East River,NB,East 34th Street,14
+22,East River,NB,Greenpoint,4
+22,East River,NB,Hunters Point South,0
+22,East River,NB,North Williamsburg,55
+22,East River,SB,Dumbo/Fulton Ferry,24
+22,East River,SB,East 34th Street,17
+22,East River,SB,Greenpoint,0
+22,East River,SB,North Williamsburg,6
+22,East River,SB,South Williamsburg,2
+22,East River,SB,Wall St/Pier 11,0
+22,Rockaway,NB,Sunset Park/BAT,0
+22,Rockaway,NB,Wall St/Pier 11,0
+22,South Brooklyn,NB,Corlears Hook,0
+22,South Brooklyn,NB,Dumbo/Fulton Ferry,8
+22,Soundview,NB,Ferry Point Park,0
+22,Soundview,NB,Soundview,0
+22,Soundview,SB,Wall St/Pier 11,0
